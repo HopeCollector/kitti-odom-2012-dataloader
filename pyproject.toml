@@ -29,9 +29,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/HopeCollector/kaist-dataloader"
-Documentation = "https://github.com/HopeCollector/kaist-dataloader#readme"
-Source = "https://github.com/HopeCollector/kaist-dataloader"
+Homepage = "https://github.com/HopeCollector/kitti-odom-2012-dataloader"
+Documentation = "https://github.com/HopeCollector/kitti-odom-2012-dataloader#readme"
+Source = "https://github.com/HopeCollector/kitti-odom-2012-dataloader"
 
 [build-system]
 requires = ["uv_build>=0.8.12,<0.9.0"]

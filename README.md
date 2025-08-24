@@ -1,6 +1,6 @@
 # KITTI Odometry 2012 Point Cloud Data Loader (English Translation)
 
-> This is an English translation of the original README_CN.md.
+> This is an English translation of the original [中文版](./README_CN.md).
 
 > **Dataset Homepage**: [KITTI Odometry Benchmark](http://www.cvlibs.net/datasets/kitti/eval_odometry.php)
 
